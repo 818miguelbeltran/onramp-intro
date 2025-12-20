@@ -9,10 +9,11 @@
   <body>
     <header>
       <h1>My Practice Webpage</h1>
-      <p>This page is for practicing headings, paragraphs, lists, and structure.</p>
+      <p>This page is for practicing headings, paragraphs, lists, structure, forms, and tables.</p>
     </header>
 
     <main>
+      <!-- ABOUT ME -->
       <section>
         <h2>About Me</h2>
         <p>
@@ -30,6 +31,7 @@
         </aside>
       </section>
 
+      <!-- GOALS -->
       <section>
         <h2>Goals</h2>
         <p>Here are a few goals I have for this course:</p>
@@ -56,6 +58,66 @@
         <h4>Extra Headings Practice</h4>
         <h5>Smaller heading example</h5>
         <h6>Smallest heading example</h6>
+      </section>
+
+      <!-- FORM -->
+      <section>
+        <h2>Contact Form</h2>
+        <p>Please fill out the form below.</p>
+
+        <form action="#" method="post">
+          <div>
+            <label for="name">Name:</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+
+          <div>
+            <label for="email">Email:</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+
+          <div>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+
+      <!-- TABLE -->
+      <section>
+        <h2>Sample Data Table</h2>
+
+        <table>
+          <caption>Weekly Study Plan (Sample)</caption>
+
+          <thead>
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Activity</th>
+              <th scope="col">Time</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>Read Odin lesson</td>
+              <td>30 minutes</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>Practice HTML</td>
+              <td>45 minutes</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>Commit and push work</td>
+              <td>20 minutes</td>
+            </tr>
+          </tbody>
+        </table>
       </section>
     </main>
 
