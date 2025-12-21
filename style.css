@@ -1,4 +1,8 @@
-/* Basic page styling */
+/* =========================
+   Box Model Demonstration
+   ========================= */
+
+/* Page base */
 body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
@@ -8,23 +12,40 @@ body {
 /* Headings */
 h1 {
   color: #2c3e50;
+  border: 2px solid #2c3e50;
+  padding: 10px;   /* space INSIDE the border */
+  margin-bottom: 20px; /* space OUTSIDE the border */
 }
 
-h2, h3, h4, h5, h6 {
+h2 {
   color: #34495e;
+  border: 2px dashed #34495e;
+  padding: 8px;
+  margin-top: 30px;
 }
 
 /* Paragraphs */
 p {
   color: #333;
+  border: 1px solid #ccc;
+  padding: 12px;   /* padding increases space between text and border */
+  margin: 16px 0;  /* margin separates paragraphs from other elements */
 }
 
 /* Links */
 a {
   color: #0066cc;
   text-decoration: none;
+  padding: 4px; /* padding increases clickable area */
 }
 
 a:hover {
   text-decoration: underline;
 }
+
+/*
+Box Model Notes:
+- margin controls space OUTSIDE an element
+- padding controls space INSIDE an element
+- border sits between margin and padding
+*/
