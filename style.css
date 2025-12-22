@@ -1,102 +1,70 @@
-/* =========================
-   Box Model Demonstration
-   ========================= */
-
-/* Page base */
+/* ===== Base Styles ===== */
 body {
   font-family: Arial, sans-serif;
+  margin: 0;
   line-height: 1.6;
-  margin: 20px;
 }
 
-/* Headings */
-h1 {
-  color: #2c3e50;
-  border: 2px solid #2c3e50;
-  padding: 10px; /* space INSIDE the border */
-  margin-bottom: 20px; /* space OUTSIDE the border */
-}
-
-h2 {
-  color: #34495e;
-  border: 2px dashed #34495e;
-  padding: 8px;
-  margin-top: 30px;
-}
-
-/* Paragraphs */
-p {
-  color: #333;
-  border: 1px solid #ccc;
-  padding: 12px; /* padding increases space between text and border */
-  margin: 16px 0; /* margin separates paragraphs from other elements */
-}
-
-/* Links */
 a {
-  color: #0066cc;
   text-decoration: none;
-  padding: 4px; /* padding increases clickable area */
+  color: white;
 }
 
-a:hover {
+/* ===== FLEXBOX NAVBAR ===== */
+.navbar {
+  display: flex;                 /* enables Flexbox */
+  justify-content: space-between;/* space between logo & links */
+  align-items: center;           /* vertical centering */
+  padding: 16px 24px;
+  background-color: #2c3e50;
+}
+
+.nav-logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;                 /* horizontal nav */
+  gap: 20px;                     /* spacing between links */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a:hover {
   text-decoration: underline;
 }
 
-/*
-Box Model Notes:
-- margin controls space OUTSIDE an element
-- padding controls space INSIDE an element
-- border sits between margin and padding
-*/
-
-/* =========================
-   Layout & Positioning Demo
-   ========================= */
-
-.center-demo {
-  border: 2px solid #999;
+/* ===== Page Content ===== */
+header,
+main,
+footer {
   padding: 20px;
-  height: 220px;
-  margin: 20px 0;
 }
 
-/* The box we want to center */
-.box {
-  border: 2px solid #2c3e50;
-  padding: 16px;
-  width: 220px;
-  text-align: center; /* centers text inside the box */
+h1,
+h2 {
+  color: #2c3e50;
 }
 
-/* Method 1 (Modern): FLEX — implemented */
-.center-demo {
-  display: flex;
-  justify-content: center; /* center horizontally */
-  align-items: center; /* center vertically */
+footer {
+  text-align: center;
+  background: #f4f4f4;
+  margin-top: 40px;
 }
 
-/* Method 2 (Positioning): absolute + transform (example)
-   Uncomment this block to try it instead of flex.
-*/
-/*
-.center-demo {
-  position: relative;
-}
+/* ===== Responsive Behavior ===== */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;      /* stack items on small screens */
+    align-items: flex-start;
+  }
 
-.center-demo .box {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
 }
-*/
-
-/* Method 3 (Display / legacy-ish): block + margin auto (horizontal only)
-   Uncomment to try it (does not vertically center).
-*/
-/*
-.center-demo .box {
-  margin: 0 auto;
-}
-*/

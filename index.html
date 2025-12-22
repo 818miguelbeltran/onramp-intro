@@ -8,70 +8,50 @@
   </head>
 
   <body>
-    <header>
+    <!-- FLEXBOX NAVBAR -->
+    <nav class="navbar">
+      <div class="nav-logo">Miguel</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#goals">Goals</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <header id="about">
       <h1>About Me</h1>
       <p>
-        Hi, I’m Miguel. This is a simple HTML-only page to practice structure, semantic tags,
-        and accessible content.
+        Hi, I’m Miguel. This page demonstrates HTML structure and a responsive
+        Flexbox navigation bar.
       </p>
     </header>
 
     <main>
-      <section>
-        <h2>Introduction</h2>
+      <section id="skills">
+        <h2>Skills I’m Building</h2>
         <p>
-          I’m learning how to build websites using HTML. My goal is to understand how to structure
-          a page clearly so it’s easy to read and navigate.
+          I’m learning semantic HTML, CSS fundamentals, the box model, and
+          Flexbox layout techniques.
         </p>
       </section>
 
-      <section>
-        <h2>Quick Facts</h2>
+      <section id="goals">
+        <h2>Goals</h2>
         <ul>
-          <li>I’m practicing semantic HTML tags</li>
-          <li>I’m learning to use headings in the correct order</li>
-          <li>I’m building confidence with GitHub and Codespaces</li>
+          <li>Build clean, readable layouts</li>
+          <li>Understand Flexbox and CSS positioning</li>
+          <li>Improve confidence using GitHub</li>
         </ul>
       </section>
 
-      <section>
-        <h2>Skills I’m Building</h2>
-        <h3>HTML</h3>
-        <p>
-          I’m learning how to use headings, paragraphs, lists, links, images, forms, and tables
-          in a structured way.
-        </p>
-
-        <h3>GitHub Basics</h3>
-        <p>
-          I’m practicing saving my work, committing changes, and pushing updates to my repository.
-        </p>
-      </section>
-
-      <section>
-        <h2>Goals</h2>
-        <ol>
-          <li>Build clean and readable HTML pages</li>
-          <li>Learn basic CSS next</li>
-          <li>Keep improving my workflow with GitHub</li>
-        </ol>
-      </section>
-
-      <!-- Layout & Positioning Demo -->
-      <section>
-        <h2>Centering Demo</h2>
-        <p>This box is centered using CSS layout techniques (flex, display, position).</p>
-
-        <div class="center-demo">
-          <div class="box">Centered Box</div>
-        </div>
-      </section>
-
-      <section>
+      <section id="contact">
         <h2>Contact</h2>
         <p>
-          You can learn more about web development at
-          <a href="https://www.theodinproject.com" target="_blank">The Odin Project</a>.
+          Learn more about web development at
+          <a href="https://www.theodinproject.com" target="_blank">
+            The Odin Project
+          </a>.
         </p>
       </section>
     </main>
