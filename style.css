@@ -13,7 +13,7 @@ body {
 h1 {
   color: #2c3e50;
   border: 2px solid #2c3e50;
-  padding: 10px;   /* space INSIDE the border */
+  padding: 10px; /* space INSIDE the border */
   margin-bottom: 20px; /* space OUTSIDE the border */
 }
 
@@ -28,8 +28,8 @@ h2 {
 p {
   color: #333;
   border: 1px solid #ccc;
-  padding: 12px;   /* padding increases space between text and border */
-  margin: 16px 0;  /* margin separates paragraphs from other elements */
+  padding: 12px; /* padding increases space between text and border */
+  margin: 16px 0; /* margin separates paragraphs from other elements */
 }
 
 /* Links */
@@ -48,4 +48,55 @@ Box Model Notes:
 - margin controls space OUTSIDE an element
 - padding controls space INSIDE an element
 - border sits between margin and padding
+*/
+
+/* =========================
+   Layout & Positioning Demo
+   ========================= */
+
+.center-demo {
+  border: 2px solid #999;
+  padding: 20px;
+  height: 220px;
+  margin: 20px 0;
+}
+
+/* The box we want to center */
+.box {
+  border: 2px solid #2c3e50;
+  padding: 16px;
+  width: 220px;
+  text-align: center; /* centers text inside the box */
+}
+
+/* Method 1 (Modern): FLEX — implemented */
+.center-demo {
+  display: flex;
+  justify-content: center; /* center horizontally */
+  align-items: center; /* center vertically */
+}
+
+/* Method 2 (Positioning): absolute + transform (example)
+   Uncomment this block to try it instead of flex.
+*/
+/*
+.center-demo {
+  position: relative;
+}
+
+.center-demo .box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+*/
+
+/* Method 3 (Display / legacy-ish): block + margin auto (horizontal only)
+   Uncomment to try it (does not vertically center).
+*/
+/*
+.center-demo .box {
+  margin: 0 auto;
+}
 */
